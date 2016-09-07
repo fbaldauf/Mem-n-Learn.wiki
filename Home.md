@@ -1,3 +1,16 @@
+# Projekt-Anforderungen
+ (-> klare Ziele)
+- Messbarkeit
+- Usability
+- Technologien
+ - HTML (5)
+ - JavaScript
+ - CSS
+ - Datenbank
+ - JSON/__XML (Pflicht!)__
+ - XSL-FO
+ - PHP
+
 # Spezifikation
 Es wird eine Webanwendung erstellt.
 Diese nutzt als Ausgabe Dokumente im HTML-Format.
